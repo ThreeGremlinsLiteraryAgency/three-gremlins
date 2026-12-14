@@ -6,12 +6,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<title>Three Gremlins Literary Agency</title>
+<title>Literary Agent Accepting Queries | Three Gremlins Literary Agency</title>
 
-<meta
-  name="description"
-  content="Three Gremlins Literary Agency — literary representation for extraordinary stories."
-/>
+
 
 <style>
 
@@ -691,12 +688,12 @@ footer {
 
 }
 
-</style>
+.skip-link{position:fixed;left:12px;top:12px;z-index:9999;padding:12px 18px;background:#c79b59;color:#090909;transform:translateY(-200%)}.skip-link:focus{transform:none}.mobile-toggle{display:none}a:focus-visible,button:focus-visible{outline:2px solid #e4c28a;outline-offset:4px}.query-open{display:inline-block;color:#e4c28a;border:1px solid #59462d;padding:6px 12px;border-radius:20px;font:600 12px/1.5 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}@media(max-width:850px){.topbar{position:static}.nav{display:flex;flex-wrap:wrap;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}.navlinks{width:100%;flex-wrap:wrap;gap:8px}.navlinks a{display:inline-flex!important}.js-nav .mobile-toggle{display:inline-flex;align-items:center;gap:8px;border:1px solid #c79b59;background:transparent;color:#e4c28a;padding:9px 12px;border-radius:4px;font:600 13px system-ui,sans-serif;cursor:pointer}.js-nav .navlinks:not(.is-open){display:none}.js-nav .navlinks.is-open{display:flex}} </style>
 
-</head>
+<meta name="description" content="Three Gremlins Literary Agency welcomes queries in horror, fantasy, romance, thrillers and suspense. Meet literary agent Milo Nakamura and review submission guidelines."><link rel="canonical" href="https://threegremlinsliterary.com/"><link rel="icon" type="image/png" href="Literary%20Agency.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Three Gremlins Literary Agency"><meta property="og:title" content="Literary Agent Accepting Queries | Three Gremlins Literary Agency"><meta property="og:description" content="Three Gremlins Literary Agency welcomes queries in horror, fantasy, romance, thrillers and suspense. Meet literary agent Milo Nakamura and review submission guidelines."><meta property="og:url" content="https://threegremlinsliterary.com/"><meta property="og:image" content="https://threegremlinsliterary.com/Literary%20Agency.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Literary Agent Accepting Queries | Three Gremlins Literary Agency"><meta name="twitter:description" content="Three Gremlins Literary Agency welcomes queries in horror, fantasy, romance, thrillers and suspense. Meet literary agent Milo Nakamura and review submission guidelines."><meta name="twitter:image" content="https://threegremlinsliterary.com/Literary%20Agency.png"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://threegremlinsliterary.com/#agency","name":"Three Gremlins Literary Agency","url":"https://threegremlinsliterary.com/","logo":"https://threegremlinsliterary.com/Literary%20Agency.png","email":"submissions@threegremlins.com"},{"@type":"Person","@id":"https://threegremlinsliterary.com/agent.html#agent","name":"Milo Nakamura","jobTitle":"Literary Agent","url":"https://threegremlinsliterary.com/agent.html","image":"https://threegremlinsliterary.com/Milo.jpg","worksFor":{"@id":"https://threegremlinsliterary.com/#agency"}}]}</script></head>
 
 
-<body>
+<body><a class="skip-link" href="#main-content">Skip to content</a>
 
 
 <!-- =========================================
@@ -720,8 +717,8 @@ footer {
 
     <!-- Main navigation -->
 
-    <nav
-      class="navlinks"
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="primary-links">Menu <span aria-hidden="true">☰</span></button><nav
+      class="navlinks" id="primary-links"
       aria-label="Primary navigation"
     >
 
@@ -768,7 +765,7 @@ footer {
      MAIN CONTENT
 ========================================= -->
 
-<main id="top">
+<main id="main-content" tabindex="-1">
 
 
 <!-- =========================================
@@ -781,7 +778,7 @@ footer {
   <div>
 
 
-    <div class="kicker">
+    <div class="query-open">Open to queries</div><div class="kicker">
       Literary representation for extraordinary stories
     </div>
 
@@ -831,7 +828,7 @@ footer {
     <img
       class="logo"
       src="Literary Agency.png"
-      alt="Three Gremlins Literary logo"
+      alt="Three Gremlins Literary logo" decoding="async" fetchpriority="high"
     />
 
 
@@ -1050,7 +1047,7 @@ footer {
         We are interested in distinctive,
         polished work with a clear point of view.
 
-        Before querying, review our current wish list,
+        Before querying, review our current <a href="wishlist.html" style="text-decoration:underline">manuscript wishlist</a>,
         submission requirements, and response policy.
 
       </p>
@@ -1116,6 +1113,6 @@ footer {
 </footer>
 
 
-</body>
+<script>(function(){var b=document.querySelector('.mobile-toggle'),n=document.getElementById('primary-links');if(!b||!n)return;document.documentElement.classList.add('js-nav');function set(v){b.setAttribute('aria-expanded',String(v));n.classList.toggle('is-open',v)}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus()}})})();</script></body>
 
 </html>
