@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Author FAQ | Three Gremlins Literary Agency</title><meta name="description" content="Answers to common author questions about querying Three Gremlins Literary Agency, manuscript submissions, debut authors and literary representation."><link rel="canonical" href="https://threegremlinsliterary.com/faq.html"><style>
+
+:root {
+  --ink: #070809;
+  --ink2: #0e1012;
+  --paper: #f4efe4;
+  --gold: #c79b59;
+  --soft: #e0c28d;
+  --muted: #aaa49b;
+  --line: rgba(199,155,89,.28);
+  --max: 1180px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wrap {
+  width: min(calc(100% - 40px), var(--max));
+  margin: auto;
+}
+
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+
+  background: rgba(7,8,9,.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(199,155,89,.16);
+}
+
+.nav {
+  min-height: 76px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 28px;
+}
+
+.brand {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+
+  letter-spacing: .22em;
+  text-transform: uppercase;
+
+  color: var(--soft);
+
+  white-space: nowrap;
+}
+
+.brand:hover {
+  color: var(--paper);
+}
+
+.navlinks {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+
+  letter-spacing: .13em;
+  text-transform: uppercase;
+
+  color: #d7d1c6;
+}
+
+.navlinks a,
+.nav-current {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 38px;
+
+  padding: 8px 16px;
+
+  white-space: nowrap;
+}
+
+.navlinks a:hover {
+  color: var(--soft);
+}
+
+.nav-current {
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+
+  color: var(--soft);
+
+  cursor: default;
+}
+
+
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+  padding: 92px 0 72px;
+  max-width: 900px;
+}
+
+.kicker,
+.eyebrow {
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .21em;
+  font-size: 11px;
+  color: var(--gold);
+}
+
+h1 {
+  margin: 14px 0 24px;
+  font-size: clamp(48px, 7vw, 84px);
+  line-height: .98;
+  font-weight: 400;
+  letter-spacing: -.03em;
+}
+
+.hero p {
+  max-width: 760px;
+  font-size: 20px;
+  color: #c8c1b6;
+}
+
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--line), transparent);
+}
+
+
+/* ==============================
+   SECTIONS
+============================== */
+
+section {
+  padding: 78px 0;
+}
+
+.section-grid {
+  display: grid;
+  grid-template-columns: .72fr 1.28fr;
+  gap: 60px;
+  align-items: start;
+}
+
+h2 {
+  margin: 10px 0 0;
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1.08;
+  font-weight: 400;
+}
+
+.copy {
+  font-size: 18px;
+  color: #c4bdb2;
+}
+
+.copy p:first-child {
+  margin-top: 0;
+}
+
+
+/* ==============================
+   STEPS
+============================== */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  margin-top: 48px;
+}
+
+.step {
+  background: var(--ink2);
+  padding: 32px 28px;
+}
+
+.num {
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: .17em;
+  color: var(--gold);
+}
+
+.step h3 {
+  margin: 18px 0 10px;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.step p {
+  margin: 0;
+  color: var(--muted);
+}
+
+
+/* ==============================
+   REQUIREMENTS
+============================== */
+
+.requirements {
+  margin-top: 48px;
+  border: 1px solid var(--line);
+  background: var(--ink2);
+}
+
+.requirement {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 28px;
+  padding: 26px 30px;
+  border-bottom: 1px solid var(--line);
+}
+
+.requirement:last-child {
+  border-bottom: none;
+}
+
+.requirement strong {
+  color: var(--soft);
+  font-weight: 400;
+}
+
+.requirement span {
+  color: var(--muted);
+}
+
+
+/* ==============================
+   POLICY
+============================== */
+
+.policy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  border: 1px solid var(--line);
+  background: var(--line);
+  margin-top: 48px;
+}
+
+.policy {
+  background: var(--ink2);
+  padding: 30px;
+}
+
+.policy h3 {
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0 0 10px;
+}
+
+.policy p {
+  margin: 0;
+  color: var(--muted);
+}
+
+
+/* ==============================
+   CTA
+============================== */
+
+.submit-box {
+  border: 1px solid var(--line);
+  padding: 46px;
+
+  display: grid;
+  grid-template-columns: 1fr auto;
+
+  gap: 32px;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(199,155,89,.07),
+      transparent 55%
+    );
+}
+
+.submit-box h2 {
+  font-size: 38px;
+  margin: 8px 0 12px;
+}
+
+.submit-box p {
+  margin: 0;
+  color: #bdb6ab;
+  max-width: 720px;
+}
+
+.btn {
+  display: inline-block;
+
+  padding: 14px 20px;
+
+  background: var(--gold);
+  color: #15120e;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.btn:hover {
+  background: var(--soft);
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+  padding: 44px 0 58px;
+  border-top: 1px solid rgba(199,155,89,.15);
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.ft {
+  color: var(--soft);
+  font-size: 14px;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+.fc {
+  margin-top: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #77736d;
+}
+
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 850px) {
+
+  .nav {
+    min-height: 70px;
+  }
+
+  .brand {
+    font-size: 12px;
+    letter-spacing: .17em;
+  }
+
+  .navlinks {
+    gap: 8px;
+  }
+
+  .navlinks a,
+  .nav-current {
+    padding: 7px 10px;
+  }
+
+  .navlinks a {
+    display: none;
+  }
+
+  .nav-current {
+    display: inline-flex;
+  }
+
+  .section-grid,
+  .submit-box {
+    grid-template-columns: 1fr;
+  }
+
+  .steps,
+  .policy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .requirement {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .foot {
+    flex-direction: column;
+  }
+
+}
+
+.faq {max-width:900px;margin:auto} .faq article {padding:24px 0;border-bottom:1px solid var(--line)} .faq h3 {font-size:23px;font-weight:400;margin:0 0 8px;color:var(--soft)} .faq p {margin:0;color:#c4bdb2;font-size:18px} main p a {color:var(--soft);text-decoration:underline} .nav {flex-wrap:wrap} .navlinks {flex-wrap:wrap} @media(max-width:850px){.navlinks a{display:inline-flex}.nav{gap:8px;padding:12px 0}.topbar{position:static}}
+</style></head><body><header class="topbar"><div class="wrap nav"><a class="brand" href="index.html">Three Gremlins Literary</a><nav class="navlinks" aria-label="Primary navigation"><a href="index.html">Home</a><a href="agent.html">About/Agent</a><a href="wishlist.html">Wishlist</a><a href="submissions.html">Submissions</a><span class="nav-current" aria-current="page">FAQ</span></nav></div></header><main><div class="wrap hero"><div class="kicker">Author Resources</div><h1>Frequently asked questions.</h1><p>What to know before querying Three Gremlins Literary Agency.</p></div><div class="divider"></div><section><div class="wrap faq"><h2>Querying and representation</h2><article><h3>Is Three Gremlins Literary Agency accepting submissions?</h3><p>Yes. We welcome polished queries from authors seeking literary representation.</p></article>
+<article><h3>What genres are you looking for?</h3><p>Our current interests include horror, thriller, suspense, fantasy and romance. Explore our <a href="wishlist.html">manuscript wishlist</a> for more detail.</p></article>
+<article><h3>How do I submit my manuscript?</h3><p>Email your query letter and synopsis, with the first ten manuscript pages attached as a PDF. Follow our <a href="submissions.html">submission guidelines</a> for the subject line and other requirements.</p></article>
+<article><h3>Does it cost money to query?</h3><p>We do not charge submission, reading or consideration fees.</p></article>
+<article><h3>Can I query multiple agents at once?</h3><p>Yes. Simultaneous queries are welcome. Please withdraw your query if you accept representation elsewhere.</p></article>
+<article><h3>Does my manuscript need to be finished?</h3><p>Fiction manuscripts should be complete and polished before querying.</p></article>
+<article><h3>What is the difference between a query letter and a synopsis?</h3><p>A query letter pitches your book and introduces you as an author. A synopsis summarizes the story, including its ending.</p></article>
+<article><h3>How long does it take to receive a response?</h3><p>Response times vary with submission volume. We aim to respond to every query.</p></article>
+<article><h3>What does a literary agent do?</h3><p>Literary agents can help authors position manuscripts, submit to publishers, negotiate contracts and develop their careers.</p></article>
+<article><h3>Does representation guarantee publication?</h3><p>No. Representation does not guarantee a publishing contract.</p></article>
+<article><h3>Do you accept debut and unpublished authors?</h3><p>Yes. You do not need previous publication credits to query us.</p></article>
+<article><h3>Do you consider previously self-published manuscripts?</h3><p>Yes, on a case-by-case basis. Please disclose the manuscript's publication history in your query.</p></article>
+<article><h3>Will every query receive a response?</h3><p>Yes. We respond to every query, although response times may vary.</p></article>
+<article><h3>Do you accept international authors?</h3><p>Yes. Authors outside the United States are welcome to query.</p></article>
+<article><h3>Do you consider AI-generated manuscripts?</h3><p>We consider AI-generated manuscripts on a case-by-case basis.</p></article></div></section><section><div class="wrap submit-box"><div><div class="eyebrow">Ready to query?</div><h2>Send us your story.</h2><p>Review our submission requirements before sending your manuscript sample.</p></div><a class="btn" href="submissions.html">Submission Guidelines</a></div></section></main><footer><div class="wrap foot"><div><div class="ft">Three Gremlins Literary</div><div class="fc">© 2026 Three Gremlins Literary. All rights reserved.</div></div><div class="fc">Serious advocacy. Unforgettable books.</div></div></footer></body></html>
